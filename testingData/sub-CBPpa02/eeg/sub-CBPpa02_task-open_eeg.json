@@ -1,0 +1,33 @@
+{
+	"CapManufacturer": "EasyCap",
+	"CapManufacturersModelName": "64Ch BrainCap-MR",
+	"ECGChannelCount": 0,
+	"EEGChannelCount": 64,
+	"EEGGround": "AFz",
+	"EEGReference": "FCz",
+	"EMGChannelCount": 2,
+	"EOGChannelCount": 0,
+	"EpochLength": 300.005,
+	"HardwareFilters": "n/a",
+	"InstitutionAddress": "Ismaninger Str. 22, 81675 Munich, Germany",
+	"InstitutionName": "Klinikum rechts der Isar, Technical University Munich",
+	"InstitutionalDepartmentName": "Neurology, TUM-Neuroimaging Center",
+	"Instructions": "Participants were instructed to stay in a wakeful and relaxed state with eyes open without performing any particular task.",
+	"Manufacturer": "Brain Products",
+	"ManufacturersModelName": "BrainAmp MR for EEG electrodes, BrainAmp ExG MR for muscle electrodes",
+	"MiscChannelCount": 0,
+	"PowerLineFrequency": 50,
+	"RecordingDuration": 300.005,
+	"RecordingType": "continuous",
+	"SamplingFrequency": 1000,
+	"SoftwareFilters": {
+		"high_pass": {
+			"cutoff": "0.016 Hz"
+		},
+		"low_pass": {
+			"cutoff": "250 Hz"
+		}
+	},
+	"TaskName": "open",
+	"TriggerChannelCount": 0
+}

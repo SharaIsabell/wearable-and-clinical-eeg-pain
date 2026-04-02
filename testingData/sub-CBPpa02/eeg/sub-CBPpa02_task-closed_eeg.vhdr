@@ -1,0 +1,176 @@
+Brain Vision Data Exchange Header File Version 2.0
+; Data created from history path: Exp_eyes_closed_vp02/Raw Data/Edit Channels/Segmentation/Edit Markers
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-CBPpa02_task-closed_eeg.eeg
+MarkerFile=sub-CBPpa02_task-closed_eeg.vmrk
+DataFormat=BINARY
+; Data orientation: VECTORIZED=ch1,pt1, ch1,pt2..., MULTIPLEXED=ch1,pt1, ch2,pt1 ...
+DataOrientation=MULTIPLEXED
+DataType=TIMEDOMAIN
+NumberOfChannels=66
+DataPoints=300004
+; Sampling interval in microseconds if time domain (convert to Hertz:
+; 1000000 / SamplingInterval) or in Hertz if frequency domain:
+SamplingInterval=1000
+
+[User Infos]
+; Each entry: Prop<Number>=<Type>,<Name>,<Value>,<Value2>,...,<ValueN>
+; Property number must be unique. Types can be int, single, string, bool, byte, double, uint
+; or arrays of those, indicated int-array etc
+; Array types have more than one value, number of values determines size of array.
+; Fields are delimited by commas, commas in strings are written \1
+
+[Binary Infos]
+BinaryFormat=INT_32
+UseBigEndianOrder=NO
+
+[Channel Infos]
+; Each entry: Ch<Channel number>=<Name>,<Reference channel name>,
+; <Resolution in "Unit">,<Unit>, Future extensions...
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in channel names are coded as "\1".
+Ch1=Fp1,,9.2247504E-08,µV
+Ch2=Fp2,,9.2247504E-08,µV
+Ch3=F3,,9.2247504E-08,µV
+Ch4=F4,,9.2247504E-08,µV
+Ch5=C3,,9.2247504E-08,µV
+Ch6=C4,,9.2247504E-08,µV
+Ch7=P3,,9.2247504E-08,µV
+Ch8=P4,,9.2247504E-08,µV
+Ch9=O1,,9.2247504E-08,µV
+Ch10=O2,,9.2247504E-08,µV
+Ch11=F7,,9.2247504E-08,µV
+Ch12=F8,,9.2247504E-08,µV
+Ch13=T7,,9.2247504E-08,µV
+Ch14=T8,,9.2247504E-08,µV
+Ch15=P7,,9.2247504E-08,µV
+Ch16=P8,,9.2247504E-08,µV
+Ch17=Fz,,9.2247504E-08,µV
+Ch18=Cz,,9.2247504E-08,µV
+Ch19=Pz,,9.2247504E-08,µV
+Ch20=Oz,,9.2247504E-08,µV
+Ch21=FC1,,9.2247504E-08,µV
+Ch22=FC2,,9.2247504E-08,µV
+Ch23=CP1,,9.2247504E-08,µV
+Ch24=CP2,,9.2247504E-08,µV
+Ch25=FC5,,9.2247504E-08,µV
+Ch26=FC6,,9.2247504E-08,µV
+Ch27=CP5,,9.2247504E-08,µV
+Ch28=CP6,,9.2247504E-08,µV
+Ch29=TP9,,9.2247504E-08,µV
+Ch30=TP10,,9.2247504E-08,µV
+Ch31=LE,,9.2247504E-08,µV
+Ch32=RE,,9.2247504E-08,µV
+Ch33=P1,,9.2247504E-08,µV
+Ch34=P2,,9.2247504E-08,µV
+Ch35=C1,,9.2247504E-08,µV
+Ch36=C2,,9.2247504E-08,µV
+Ch37=FT9,,9.2247504E-08,µV
+Ch38=FT10,,9.2247504E-08,µV
+Ch39=AF3,,9.2247504E-08,µV
+Ch40=AF4,,9.2247504E-08,µV
+Ch41=FC3,,9.2247504E-08,µV
+Ch42=FC4,,9.2247504E-08,µV
+Ch43=CP3,,9.2247504E-08,µV
+Ch44=CP4,,9.2247504E-08,µV
+Ch45=PO3,,9.2247504E-08,µV
+Ch46=PO4,,9.2247504E-08,µV
+Ch47=F5,,9.2247504E-08,µV
+Ch48=F6,,9.2247504E-08,µV
+Ch49=C5,,9.2247504E-08,µV
+Ch50=C6,,9.2247504E-08,µV
+Ch51=P5,,9.2247504E-08,µV
+Ch52=P6,,9.2247504E-08,µV
+Ch53=PO9,,9.2247504E-08,µV
+Ch54=Iz,,9.2247504E-08,µV
+Ch55=FT7,,9.2247504E-08,µV
+Ch56=FT8,,9.2247504E-08,µV
+Ch57=TP7,,9.2247504E-08,µV
+Ch58=TP8,,9.2247504E-08,µV
+Ch59=PO7,,9.2247504E-08,µV
+Ch60=PO8,,9.2247504E-08,µV
+Ch61=Fpz,,9.2247504E-08,µV
+Ch62=PO10,,9.2247504E-08,µV
+Ch63=CPz,,9.2247504E-08,µV
+Ch64=POz,,9.2247504E-08,µV
+Ch65=Ne,,9.2247504E-08,µV
+Ch66=Ma,,9.2247504E-08,µV
+
+[Channel User Infos]
+; Each entry: Prop<Number>=Ch<ChannelNumber>,<Type>,<Name>,<Value>,<Value2>,...,<ValueN>
+; Property number must be unique. Types can be int, single, string, bool, byte, double, uint
+; or arrays of those, indicated int-array etc
+; Array types have more than one value, number of values determines size of array.
+; Fields are delimited by commas, commas in strings are written \1
+; Properties are assigned to channels using their channel number.
+
+[Coordinates]
+; Each entry: Ch<Channel number>=<Radius>,<Theta>,<Phi>
+Ch1=1,-90,-72
+Ch2=1,90,72
+Ch3=1,-60,-51
+Ch4=1,60,51
+Ch5=1,-45,0
+Ch6=1,45,0
+Ch7=1,-60,51
+Ch8=1,60,-51
+Ch9=1,-90,72
+Ch10=1,90,-72
+Ch11=1,-90,-36
+Ch12=1,90,36
+Ch13=1,-90,0
+Ch14=1,90,0
+Ch15=1,-90,36
+Ch16=1,90,-36
+Ch17=1,45,90
+Ch18=1,0,0
+Ch19=1,45,-90
+Ch20=1,90,-90
+Ch21=1,-31,-46
+Ch22=1,31,46
+Ch23=1,-31,46
+Ch24=1,31,-46
+Ch25=1,-69,-21
+Ch26=1,69,21
+Ch27=1,-69,21
+Ch28=1,69,-21
+Ch29=1,-113,18
+Ch30=1,113,-18
+Ch31=1,-115,-54
+Ch32=1,115,54
+Ch33=1,-49,68
+Ch34=1,49,-68
+Ch35=1,-23,0
+Ch36=1,23,0
+Ch37=1,-113,-18
+Ch38=1,113,18
+Ch39=1,-74,-68
+Ch40=1,74,68
+Ch41=1,-49,-29
+Ch42=1,49,29
+Ch43=1,-49,29
+Ch44=1,49,-29
+Ch45=1,-74,68
+Ch46=1,74,-68
+Ch47=1,-74,-41
+Ch48=1,74,41
+Ch49=1,-68,0
+Ch50=1,68,0
+Ch51=1,-74,41
+Ch52=1,74,-41
+Ch53=1,-113,54
+Ch54=1,112,-90
+Ch55=1,-90,-18
+Ch56=1,90,18
+Ch57=1,-90,18
+Ch58=1,90,-18
+Ch59=1,-90,54
+Ch60=1,90,-54
+Ch61=1,90,90
+Ch62=1,113,-54
+Ch63=1,22,-90
+Ch64=1,67,-90
+Ch65=0,0,0
+Ch66=0,0,0
